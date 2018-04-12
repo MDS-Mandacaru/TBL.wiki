@@ -15,4 +15,8 @@ William Elias Alves | :confused: | :confused: | :confused: | :cold_sweat:  | :co
 Legenda | Ruim - :cold_sweat: | Bom - :confused: | Ótimo - :smile:
 ------- | ------- | ------- | ------- | 
 
+# Resumo de tecnologias ágeis
+
+### Scrum
+### XP
 
