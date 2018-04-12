@@ -4,6 +4,6 @@
 
 * Planejamento da release
 
-### Sprint 0
+#### Sprint 0
 
 [[Issue 2|Issue 2]]
