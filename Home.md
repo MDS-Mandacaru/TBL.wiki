@@ -1,6 +1,6 @@
 # **Grupo Mandacarú**
 
-> Acesse nossa documentação oficial neste link: [MDS-Mandacaru](https://github.com/MDS-Mandacaru)
+> Acesse nossa documentação oficial neste link: [Documentação Mandacarú](https://mds-mandacaru.github.io/Documentacao-Mandacaru/)
 
 ### Integrantes
 
